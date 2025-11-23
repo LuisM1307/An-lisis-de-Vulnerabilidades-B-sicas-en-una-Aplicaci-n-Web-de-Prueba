@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vulnerabilidades Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Vulnerabilidades en la Seguridad Web</h1>
+    <p>Estudio sobre ataques comunes y malas prácticas de seguridad</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>🔹 Inyección a Base de Datos (SQL Injection)</h2>
+        <p>Es una vulnerabilidad que permite a un atacante insertar o manipular consultas SQL. 
+        Ocurre cuando los datos ingresados por el usuario no son validados y se integran directamente 
+        a las consultas. Puede ocasionar robo, pérdida o modificación de información.</p>
+        <p><b>Ejemplo:</b> <code>' OR '1'='1 --</code></p>
+        <p><b>Prevención:</b> Usar consultas preparadas, validación de entradas y sanitización.</p>
+    </div>
+
+    <div class="card">
+        <h2>🔹 XSS (Cross-Site Scripting)</h2>
+        <p>El atacante inserta scripts maliciosos en páginas web para robar cookies, sesiones
+        o redirigir al usuario a sitios falsos. Afecta al navegador del usuario y compromete su seguridad.</p>
+        <p><b>Ejemplo:</b> <code>&lt;script&gt;alert('Hacked')&lt;/script&gt;</code></p>
+        <p><b>Prevención:</b> Escapar caracteres especiales y validar campos antes de mostrarlos.</p>
+    </div>
+
+    <div class="card">
+        <h2>🔹 Fallos de Validación</h2>
+        <p>Ocurren cuando el sistema no verifica correctamente los datos introducidos por el usuario.
+        Esto puede permitir el ingreso de datos peligrosos, incorrectos o inesperados.</p>
+        <p><b>Riesgos:</b> Inyección de datos, ejecución de código y fallos de autenticación.</p>
+        <p><b>Prevención:</b> Validación tanto en cliente como en servidor, uso de filtros y tipos de datos.</p>
+    </div>
+
+    <div class="card">
+        <h2>🔹 Manejo Inseguro de Sesiones</h2>
+        <p>Se produce cuando los sistemas de gestión de sesiones no protegen adecuadamente
+        las cookies o tokens de autenticación. Puede permitir el secuestro de sesiones.</p>
+        <p><b>Riesgos:</b> Robo de identidad, acceso no autorizado y ataques de fuerza bruta.</p>
+        <p><b>Prevención:</b> Cookies seguras, expiración de sesión, HTTPS y regeneración de ID.</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 | Seguridad Informática - Página educativa
+</footer>
+
+</body>
+</html>
